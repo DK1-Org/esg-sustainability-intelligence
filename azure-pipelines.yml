@@ -7,10 +7,10 @@ pr: none
 
 variables:
   pythonVersion: '3.11'
-  azureServiceConnection: 'REPLACE_WITH_AZURE_SERVICE_CONNECTION'
-  resourceGroup: 'rg-esg-intelligence'
+  azureServiceConnection: 'esg-azure-production'
+  resourceGroup: 'DK-RG'
   location: 'eastus'
-  appName: 'REPLACE_WITH_GLOBALLY_UNIQUE_APP_NAME'
+  appName: 'DK-App'
 
 stages:
 - stage: TestAndPackage
