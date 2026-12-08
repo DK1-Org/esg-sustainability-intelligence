@@ -10,7 +10,7 @@ variables:
   azureServiceConnection: 'esg-azure-production'
   resourceGroup: 'DK-RG'
   location: 'eastus'
-  appName: 'DK-App'
+  appName: 'esg-intelligence-dinesh-2026'
 
 stages:
 - stage: TestAndPackage
